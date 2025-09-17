@@ -1,0 +1,19 @@
+body{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-color: bisque;
+}
+
+.timer-box{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+  color: #fff;
+}
+
+span{
+  color: red;
+  font-size: 4rem;
+}
+
